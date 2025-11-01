@@ -1,0 +1,107 @@
+body{
+    background-color: burlywood;
+}
+
+h1{
+    color: black;
+    text-align: center;
+}
+
+p{
+    color: aqua;
+    text-align: center;
+}
+
+ /* pantallas mediana */
+    @media (min-width: 600px) {
+      body {
+        background-color: blue;
+      }
+
+      h1{
+    color: rgb(158, 14, 14);
+    text-align: center;
+}
+
+p{
+    color: rgb(189, 218, 24);
+    text-align: center;
+}
+    }
+
+    /* pantallas grandes */
+    @media (min-width: 1024px) {
+      body {
+        background-color: cadetblue;
+      }
+      h1{
+    color: rgb(29, 48, 226);
+    text-align: center;
+}
+
+p{
+    color: rgb(51, 32, 15);
+    text-align: center;
+}
+    }
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+.caja{
+    background-color: crimson;
+    border-radius: 20px;
+    padding: 20px;
+}
+/*Pantalla para celulares largos y tablets largas */
+@media (min-width: 768px) {
+    body{
+        background-color: rgb(230, 56, 44);
+    }
+
+    .contenedor{
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .caja{
+        width: 30%;
+    }
+}
+/* pantalla para tablets largas o portatiles*/
+@media (min-width: 992px) {
+    body{
+        background-color: rgb(30, 147, 224);
+    }
+
+    .contenedor{
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .caja{
+        width: 25%;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1200px) {
+    body{
+        background-color: rgb(157, 224, 70);
+    }
+
+    .contenedor{
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .caja{
+        width: 25%;
+        font-size: 15px;
+    }
+}
